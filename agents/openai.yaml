@@ -1,0 +1,4 @@
+interface:
+  display_name: "一人一智 · 逻辑优先剪辑"
+  short_description: "完整读片与理顺逻辑，调用真实Motion动作，做好原声、封面、收尾和可追溯备份"
+  default_prompt: "用 $yirenyizhi-video-director 剪辑本期素材，先读全部录次、理清完整逻辑，再沿用指定参考制作原声、Motion动作、独立封面和检查交付。"

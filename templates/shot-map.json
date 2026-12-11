@@ -1,0 +1,21 @@
+{
+  "schema": "yirenyizhi-shot-map/1",
+  "shots": [],
+  "example_fields": {
+    "source_file": "",
+    "source_in": 0,
+    "source_out": 0,
+    "output_start": 0,
+    "output_end": 0,
+    "complete_sentence": "",
+    "objects": [],
+    "trigger_word_or_gesture": "",
+    "action": "",
+    "reading_hold": "",
+    "exit": "",
+    "origin": "native-template | own-overlay | real-source | stock-material",
+    "template_version_or_source": "",
+    "limits_and_privacy": "",
+    "review_status": "not-reviewed"
+  }
+}

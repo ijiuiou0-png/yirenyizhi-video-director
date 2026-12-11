@@ -1,0 +1,21 @@
+{
+  "schema": "yirenyizhi-review/1",
+  "logic_complete": false,
+  "all_sources_registered": false,
+  "source_transcription_scope": "not-started",
+  "original_audio_cleanup_scope": "not-started",
+  "final_asr_scope": "not-started",
+  "manual_listening_scope": "not-started",
+  "visual_motion_review_scope": "not-started",
+  "cover_ratio_and_crop_review": [],
+  "native_plan_instance_render_exists": false,
+  "full_decode_passed": false,
+  "audio_video_sync_checked": false,
+  "ending_complete": false,
+  "private_data_reviewed": false,
+  "external_copy_hash_verified": false,
+  "exported": false,
+  "user_accepted": false,
+  "platform_states": {},
+  "remaining_issues": []
+}

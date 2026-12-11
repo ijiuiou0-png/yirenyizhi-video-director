@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "purpose": "Owned portable workflow only; external templates, media and credentials excluded",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/workflow.md",
+    "references/motion-and-assets.md",
+    "references/shot-menu.md",
+    "references/visual-and-publishing.md",
+    "references/review-and-delivery.md",
+    "references/known-decisions.md",
+    "references/sources.md",
+    "references/profiles.json",
+    "scripts/media_audit.py",
+    "scripts/new_project.py",
+    "scripts/local_resources.py",
+    "scripts/motion_assets.py",
+    "scripts/pack_skill.py",
+    "templates/logic-map.md",
+    "templates/shot-map.json",
+    "templates/review-report.json",
+    "portable-files.json"
+  ]
+}

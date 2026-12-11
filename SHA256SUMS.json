@@ -1,0 +1,101 @@
+{
+  "skill": "yirenyizhi-video-director",
+  "version": "2.0.0",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6447,
+      "sha256": "ba1cc89c77355ad66ac2b500201cbf9ec811c02329cb574dc2aea056eb35b8f6"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 389,
+      "sha256": "1c4484e09e756207aa7f3ea282d3f9c5c085ec2302f5018857241a5d48473e13"
+    },
+    {
+      "path": "references/workflow.md",
+      "bytes": 4145,
+      "sha256": "62301b84394430c2f25580be5edb62fcad48c1d150e885c2a85e19c4c711e3c9"
+    },
+    {
+      "path": "references/motion-and-assets.md",
+      "bytes": 4854,
+      "sha256": "01da052dea4f23fa095f10ed3ed4afc9d199fc603d2efc29b14030c3f0a569c7"
+    },
+    {
+      "path": "references/shot-menu.md",
+      "bytes": 3047,
+      "sha256": "68a3c16e7d3811334437b14f2980cf81e580b9273dc164662859e512c5aa96a4"
+    },
+    {
+      "path": "references/visual-and-publishing.md",
+      "bytes": 3715,
+      "sha256": "db97b4594608639fd5c1935425c700a76287081396d4b835447880335de7ce86"
+    },
+    {
+      "path": "references/review-and-delivery.md",
+      "bytes": 3080,
+      "sha256": "682e898db33993908dd3668be88bf3db78bcdfb985a1c223ccb3bece068df443"
+    },
+    {
+      "path": "references/known-decisions.md",
+      "bytes": 2852,
+      "sha256": "52ee03940e30fb98bcf1d419e95f7c22960d3c19045e252253b3cf9b56bb643a"
+    },
+    {
+      "path": "references/sources.md",
+      "bytes": 1919,
+      "sha256": "cdc6f42428ca23f9b4e991afcd8b2081073f7ede9d0c70594d35b6f6a11defda"
+    },
+    {
+      "path": "references/profiles.json",
+      "bytes": 1788,
+      "sha256": "6c7dd38f20ce51d50f1c3776a23f3eea8171af8562269ac9067e4802754f1f90"
+    },
+    {
+      "path": "scripts/media_audit.py",
+      "bytes": 3179,
+      "sha256": "a017c6a8691a23a1c1166724ad269ee509347f55b11a33e96b94847fd30da17a"
+    },
+    {
+      "path": "scripts/new_project.py",
+      "bytes": 2680,
+      "sha256": "d14cd6ab7118903967cdcbad9f4c971e3189e026a6f78f56e5ed45ac3b80618b"
+    },
+    {
+      "path": "scripts/local_resources.py",
+      "bytes": 1294,
+      "sha256": "dd95cfe7753865ca76e87c907109e8227d6eaffd19be997c28523706020e8d1d"
+    },
+    {
+      "path": "scripts/motion_assets.py",
+      "bytes": 5102,
+      "sha256": "0babcfc6a34976d33934bdb508cd722a70a862769b3c054609eda86a86d9d187"
+    },
+    {
+      "path": "scripts/pack_skill.py",
+      "bytes": 3632,
+      "sha256": "7b39603f7f933c4390e3bb56668e1fd6ee5f43b0ea1621de3e6c61112a56de29"
+    },
+    {
+      "path": "templates/logic-map.md",
+      "bytes": 478,
+      "sha256": "39ea07e2f28a8bb5eb83234abcb15fc0aac3c1dccfab6ff32f49bc52441b4a24"
+    },
+    {
+      "path": "templates/shot-map.json",
+      "bytes": 513,
+      "sha256": "55f25d360353f6e4b5eed319962b4d4589fd9cfd64a38d72213b4cbd3ad5b742"
+    },
+    {
+      "path": "templates/review-report.json",
+      "bytes": 674,
+      "sha256": "46acab57c062d0c3a454a22ae72de7aa1537362252497be8a4a69e4782eae419"
+    },
+    {
+      "path": "portable-files.json",
+      "bytes": 742,
+      "sha256": "455b693baf4fd1ff61283a5ca75d3e536e46889794b0cae05d0e20083026a871"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "yirenyizhi-portable-profiles/1",
+  "version": "2.0.0",
+  "default_for_grok_tech": "grokbot-native-385712",
+  "local_binding": "~/.config/yirenyizhi-video-director/resources.json (optional, not included)",
+  "priority": ["current user reference", "latest explicitly selected series anchor", "verified profile"],
+  "profiles": [
+    {
+      "id": "grokbot-native-385712",
+      "video": "深海军蓝、大人物、真实证据、阿杜原生动作，白字蓝青与少量金色强调",
+      "cover": "白蓝细网格、真人独立抠图、自然睁眼、黑蓝粗字、每期独立构图",
+      "signature": "一人一智",
+      "default_output": {"ratio": "16:9", "width": 1920, "height": 1080, "fps": 60},
+      "cover_ratios": ["16:9", "4:3"],
+      "selected_style_anchor_on": "2026-11-10",
+      "cover_direction_corrected_on": "2026-11-11",
+      "native_template": {"id": "385712", "tested_version": "0.2.7-open-beta", "is_latest_verified": false},
+      "resource_keys": ["grok_native_anchor", "native_package_385712", "whiteblue_cover_anchor", "grok_generation_v3"],
+      "latest_example": {"name": "Grok视频生成体验V3", "duration_s": 69, "date": "2026-11-14", "status": "exported-and-spot-reviewed", "user_accepted": false, "published_verified": false}
+    },
+    {"id": "single-camera-interview", "rule": "问题回答完整，原声清楚、身份标记准确、适量景别变化；题材与用户指定参考优先"},
+    {"id": "hardware-and-family", "rule": "人物与真实操作并重，开箱猜测/体验判断/实测条件完整；不机械套深色口播布局"},
+    {"id": "paper-and-boundary", "rule": "用户明确选择白底纸面、破框等参考时使用，保持同一期视觉一致；未取得原包须说明适配范围"}
+  ]
+}
